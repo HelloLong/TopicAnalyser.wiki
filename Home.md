@@ -1,5 +1,4 @@
 Welcome to the TopicAnalyser wiki!
-Welcome to the curly-parakeet wiki!
 
 王菁英 jingyingwang@Ctrip.com
 
